@@ -1,0 +1,1217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音国际版黄版免费高清视频_短视频画质解析_版本功能区别</title>
+<meta name="description" content="抖音国际版黄版免费高清视频是本次梳理的核心对象，页面汇总版本画质差异、高清播放设置、内容分区入口、常见问题与用户实测评论，适合想弄清观看体验与版本区别的短视频用户参考。">
+<meta name="keywords" content="短视频画质设置,版本功能对比,高清播放体验,内容分区导航,观看体验实测">
+<style>
+:root{
+  --bg:#0d0f14;
+  --bg-soft:#13161e;
+  --panel:#181c26;
+  --panel-2:#1f2430;
+  --line:#2a3040;
+  --line-soft:#232835;
+  --text:#e8ebf2;
+  --text-2:#a8b0c2;
+  --text-3:#7b8499;
+  --brand:#ffd23f;
+  --brand-2:#ff3d71;
+  --brand-3:#3fd0ff;
+  --ok:#3ddc97;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 8px 28px rgba(0,0,0,.35);
+  --max:1340px;
+  --sticky-h:104px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font);
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px}
+[id]{scroll-margin-top:calc(var(--sticky-h) + 14px)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+
+/* ===== 吸顶公告条 ===== */
+.notice-bar{
+  background:linear-gradient(90deg,#2a1d00,#3a2400 45%,#2a1d00);
+  border-bottom:1px solid #4a3500;
+  color:#ffe9a8;
+  font-size:13px;
+}
+.notice-bar .wrap{
+  display:flex;align-items:center;gap:12px;
+  min-height:36px;padding-top:6px;padding-bottom:6px;
+}
+.notice-bar .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--brand);
+  box-shadow:0 0 0 4px rgba(255,210,63,.15);flex:none;
+}
+.notice-bar .nb-text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.notice-bar .nb-text b{color:#fff;font-weight:600}
+.notice-bar .nb-link{
+  flex:none;font-size:12px;padding:2px 10px;border-radius:20px;
+  border:1px solid #6b4e00;color:#ffdf7a;
+}
+.notice-bar .nb-link:hover{background:#4a3500}
+
+/* ===== 吸顶页头 ===== */
+.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(13,15,20,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  display:flex;align-items:center;gap:18px;
+  min-height:68px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:conic-gradient(from 200deg,var(--brand),var(--brand-2),var(--brand-3),var(--brand));
+  display:grid;place-items:center;position:relative;
+  box-shadow:0 0 0 1px rgba(255,255,255,.08);
+}
+.logo-mark svg{width:22px;height:22px}
+.logo-text{font-size:16px;font-weight:800;letter-spacing:.3px;white-space:nowrap}
+.logo-text span{color:var(--brand)}
+.main-nav{display:flex;gap:4px;flex:1;min-width:0;flex-wrap:wrap}
+.main-nav a{
+  font-size:13.5px;color:var(--text-2);padding:6px 11px;border-radius:8px;
+  white-space:nowrap;transition:.15s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--text);background:var(--panel-2)}
+.head-actions{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative}
+.search-box input{
+  width:190px;background:var(--panel);border:1px solid var(--line);
+  color:var(--text);border-radius:9px;padding:7px 11px 7px 32px;font-size:13px;
+  outline:none;transition:.15s;
+}
+.search-box input:focus{border-color:var(--brand);width:220px}
+.search-box .ico{
+  position:absolute;left:10px;top:50%;transform:translateY(-50%);
+  width:14px;height:14px;stroke:var(--text-3);fill:none;stroke-width:2;
+}
+.btn-primary{
+  background:var(--brand);color:#1a1400;font-weight:700;font-size:13.5px;
+  padding:8px 16px;border-radius:9px;border:none;cursor:pointer;
+  transition:.15s;white-space:nowrap;
+}
+.btn-primary:hover{filter:brightness(1.08)}
+.menu-toggle{
+  display:none;background:var(--panel);border:1px solid var(--line);
+  color:var(--text);border-radius:9px;width:38px;height:38px;cursor:pointer;
+  align-items:center;justify-content:center;
+}
+.menu-toggle svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(255,61,113,.16),transparent 62%),
+    radial-gradient(700px 340px at 12% 110%,rgba(63,208,255,.12),transparent 60%),
+    var(--bg-soft);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:44px;
+  padding:52px 0 56px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;color:var(--brand);background:rgba(255,210,63,.1);
+  border:1px solid rgba(255,210,63,.28);border-radius:20px;
+  padding:4px 13px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(28px,3.6vw,44px);
+  letter-spacing:-.5px;margin-bottom:16px;
+  background:linear-gradient(100deg,#fff 30%,#ffd23f 70%,#ff8fa8);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-desc{color:var(--text-2);font-size:15px;max-width:540px;margin-bottom:22px}
+.hero-desc b{color:var(--text);font-weight:600}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn-ghost{
+  border:1px solid var(--line);background:var(--panel);color:var(--text);
+  padding:9px 18px;border-radius:9px;font-size:13.5px;font-weight:600;
+  cursor:pointer;transition:.15s;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:21px;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:12.5px;color:var(--text-3)}
+.hero-visual{position:relative;height:330px}
+.phone{
+  position:absolute;right:12px;top:0;width:200px;height:330px;
+  border-radius:26px;background:#0a0c11;border:2px solid #2e3547;
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.phone::before{
+  content:"";position:absolute;left:50%;top:8px;transform:translateX(-50%);
+  width:56px;height:5px;border-radius:3px;background:#2e3547;z-index:3;
+}
+.phone-screen{
+  position:absolute;inset:0;
+  background:linear-gradient(160deg,#1b2130,#0f131b 60%);
+  display:flex;flex-direction:column;justify-content:flex-end;padding:14px 12px;gap:8px;
+}
+.phone-screen .bar{height:8px;border-radius:4px;background:#2b3244}
+.phone-screen .bar.w1{width:70%}
+.phone-screen .bar.w2{width:45%}
+.phone-screen .bar.w3{width:58%;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+.phone-play{
+  position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);
+  width:56px;height:56px;border-radius:50%;
+  background:rgba(255,210,63,.16);border:1.5px solid rgba(255,210,63,.6);
+  display:grid;place-items:center;
+}
+.phone-play svg{width:20px;height:20px;fill:var(--brand);margin-left:3px}
+.float-card{
+  position:absolute;background:var(--panel);border:1px solid var(--line);
+  border-radius:12px;padding:10px 13px;box-shadow:var(--shadow);
+  font-size:12px;color:var(--text-2);line-height:1.5;
+}
+.float-card b{display:block;color:var(--text);font-size:13px}
+.float-1{left:0;top:26px;width:172px}
+.float-2{left:6px;bottom:34px;width:186px}
+.float-2 .tagline{color:var(--brand);font-weight:700;font-size:12.5px}
+
+/* ===== 三栏布局 ===== */
+.layout{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 250px;
+  gap:26px;padding:32px 0 56px;align-items:start;
+}
+.col-left{position:sticky;top:calc(var(--sticky-h) + 14px)}
+.col-right{position:sticky;top:calc(var(--sticky-h) + 14px);display:flex;flex-direction:column;gap:16px}
+.side-title{
+  font-size:12px;letter-spacing:1.2px;color:var(--text-3);
+  text-transform:uppercase;margin-bottom:10px;font-weight:700;
+}
+.chan-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 10px;border-radius:8px;font-size:13.5px;color:var(--text-2);
+  transition:.15s;
+}
+.chan-list a:hover,.chan-list a:focus-visible{background:var(--panel-2);color:var(--text)}
+.chan-list a .cnt{font-size:11.5px;color:var(--text-3)}
+.chan-list a.active{background:rgba(255,210,63,.1);color:var(--brand);font-weight:600}
+.side-panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 16px;
+}
+.rank-list{list-style:none;padding:0;margin:0;counter-reset:rank}
+.rank-list li{
+  counter-increment:rank;display:flex;gap:10px;padding:8px 0;
+  border-bottom:1px dashed var(--line-soft);font-size:13px;margin:0;
+}
+.rank-list li:last-child{border-bottom:none;padding-bottom:0}
+.rank-list li::before{
+  content:counter(rank);flex:none;width:18px;height:18px;border-radius:5px;
+  background:var(--panel-2);color:var(--text-3);font-size:11px;font-weight:700;
+  display:grid;place-items:center;margin-top:3px;
+}
+.rank-list li:nth-child(1)::before{background:var(--brand);color:#1a1400}
+.rank-list li:nth-child(2)::before{background:#8a93a8;color:#0d0f14}
+.rank-list li:nth-child(3)::before{background:#b07845;color:#0d0f14}
+.rank-list a{color:var(--text-2);line-height:1.5}
+.rank-list a:hover{color:var(--brand)}
+.rank-list .meta{display:block;font-size:11.5px;color:var(--text-3)}
+.update-feed{list-style:none;padding:0;margin:0;font-size:12.5px}
+.update-feed li{
+  padding:7px 0;border-bottom:1px dashed var(--line-soft);margin:0;
+  display:flex;gap:8px;
+}
+.update-feed li:last-child{border-bottom:none}
+.update-feed .t{color:var(--brand-3);flex:none;font-variant-numeric:tabular-nums;font-size:11.5px;padding-top:2px}
+.update-feed .n{color:var(--text-2);line-height:1.55}
+.update-feed .n b{color:var(--text);font-weight:600}
+
+/* ===== 通用板块 ===== */
+.section{margin-bottom:38px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:20px;letter-spacing:-.2px;display:flex;align-items:center;gap:9px;
+}
+.sec-head h2::before{
+  content:"";width:4px;height:18px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+}
+.sec-head .sub{font-size:12.5px;color:var(--text-3);margin-top:4px}
+.sec-more{font-size:12.5px;color:var(--text-2);border:1px solid var(--line);padding:4px 12px;border-radius:20px}
+.sec-more:hover{color:var(--brand);border-color:var(--brand)}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;font-size:14.5px;color:var(--text-2);
+}
+.overview strong{color:var(--text)}
+.overview .ov-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.ov-item{background:var(--panel-2);border-radius:var(--radius-sm);padding:12px 14px}
+.ov-item b{display:block;color:var(--brand);font-size:13px;margin-bottom:3px}
+.ov-item span{font-size:12.5px;color:var(--text-3);line-height:1.6}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.18s;
+}
+.card:hover{border-color:#3a4256;transform:translateY(-2px)}
+.card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-img img{width:100%;height:100%;object-fit:cover}
+.card-badge{
+  position:absolute;left:9px;top:9px;font-size:11px;font-weight:700;
+  background:rgba(13,15,20,.78);color:var(--brand);padding:2px 8px;border-radius:5px;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:14.5px;line-height:1.45}
+.card-body .look{font-size:12.5px;color:var(--text-2);line-height:1.62;flex:1}
+.tagrow{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11px;color:var(--text-2);background:var(--panel-2);
+  border:1px solid var(--line-soft);padding:1px 7px;border-radius:5px;
+}
+.tag.hl{color:var(--brand);border-color:rgba(255,210,63,.3);background:rgba(255,210,63,.08)}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:8px;
+}
+.card-meta .hot{color:var(--brand-2);font-weight:700}
+
+/* 动态列表 */
+.dyn-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+.dyn-item{
+  display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line-soft);
+  align-items:flex-start;
+}
+.dyn-item .time{
+  flex:none;font-size:11.5px;color:var(--brand-3);background:rgba(63,208,255,.08);
+  border:1px solid rgba(63,208,255,.2);padding:1px 7px;border-radius:5px;
+  margin-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.dyn-item .txt{min-width:0}
+.dyn-item .txt b{font-size:13.5px;display:block;color:var(--text);margin-bottom:1px}
+.dyn-item .txt span{font-size:12.5px;color:var(--text-3);line-height:1.55}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 14px;transition:.15s;display:block;
+}
+.cat:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat b{display:block;font-size:13.5px;margin-bottom:2px}
+.cat span{font-size:11.5px;color:var(--text-3)}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 30px;font-size:14.5px;color:var(--text-2);
+}
+.article h3{
+  font-size:16px;color:var(--text);margin:22px 0 9px;
+  padding-left:11px;border-left:3px solid var(--brand);
+}
+.article h3:first-child{margin-top:0}
+.article p{line-height:1.85}
+.article strong{color:var(--text)}
+.article ul li::marker{color:var(--brand)}
+.article .callout{
+  background:var(--panel-2);border-left:3px solid var(--brand-3);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  padding:12px 16px;margin:14px 0;font-size:13.5px;color:var(--text-2);
+}
+.article .callout b{color:var(--brand-3)}
+
+/* 对照表 */
+.compare{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0 6px;color:var(--text-2)}
+.compare th,.compare td{border:1px solid var(--line-soft);padding:9px 12px;text-align:left;vertical-align:top}
+.compare th{background:var(--panel-2);color:var(--text);font-weight:700;font-size:12.5px;white-space:nowrap}
+.compare td b{color:var(--text)}
+
+/* 指南步骤 */
+.steps{counter-reset:step;display:flex;flex-direction:column;gap:12px}
+.step{
+  counter-increment:step;display:flex;gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 16px;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);flex:none;
+  font-size:16px;font-weight:800;color:var(--brand);
+  width:34px;line-height:1.4;
+}
+.step .s-body b{display:block;font-size:14px;margin-bottom:2px}
+.step .s-body span{font-size:13px;color:var(--text-3);line-height:1.65}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:13px 16px;font-size:14px;font-weight:600;color:var(--text);
+  list-style:none;display:flex;align-items:center;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:none;width:18px;height:18px;border-radius:5px;
+  background:var(--panel-2);color:var(--brand);font-weight:800;font-size:14px;
+  display:grid;place-items:center;line-height:1;
+}
+.faq details[open] summary::before{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq .ans{padding:0 16px 14px 44px;font-size:13.5px;color:var(--text-2);line-height:1.78}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;
+}
+.cmt-top{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;
+  display:grid;place-items:center;font-size:12px;font-weight:700;color:#0d0f14;
+}
+.cmt-top .name{font-size:13px;font-weight:600}
+.cmt-top .when{font-size:11.5px;color:var(--text-3);margin-left:auto}
+.cmt p{font-size:13px;color:var(--text-2);line-height:1.7;margin:0}
+.cmt p b{color:var(--brand)}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:11px}
+.news{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  overflow:hidden;transition:.15s;
+}
+.news:hover{border-color:#3a4256}
+.news img{width:132px;height:100%;min-height:88px;object-fit:cover}
+.news .n-body{padding:11px 14px 11px 0}
+.news h3{font-size:14px;margin-bottom:3px}
+.news .n-meta{font-size:11.5px;color:var(--text-3);margin-bottom:3px}
+.news .n-sum{font-size:12.5px;color:var(--text-2);line-height:1.6}
+
+/* 相关推荐标签索引 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rec-tags a{
+  font-size:13px;background:var(--panel);border:1px solid var(--line);
+  padding:7px 14px;border-radius:22px;color:var(--text-2);transition:.15s;
+}
+.rec-tags a:hover{color:var(--brand);border-color:var(--brand);background:rgba(255,210,63,.07)}
+.rec-tags a small{color:var(--text-3);margin-left:5px;font-size:11px}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px;margin-top:4px}
+.timeline::before{
+  content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2),transparent);
+}
+.tl-item{position:relative;padding-bottom:16px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-22px;top:7px;width:9px;height:9px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--brand);
+}
+.tl-item .tl-date{font-size:11.5px;color:var(--brand);font-weight:700;font-variant-numeric:tabular-nums}
+.tl-item b{display:block;font-size:13.5px;margin:1px 0 1px}
+.tl-item span{font-size:12.5px;color:var(--text-3);line-height:1.6}
+
+/* 可信度分层 */
+.layer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.layer{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 15px;
+}
+.layer .lv{font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:5px;display:inline-block;margin-bottom:7px}
+.layer.l1 .lv{background:rgba(61,220,151,.14);color:var(--ok)}
+.layer.l2 .lv{background:rgba(255,210,63,.14);color:var(--brand)}
+.layer.l3 .lv{background:rgba(255,61,113,.14);color:var(--brand-2)}
+.layer b{display:block;font-size:13.5px;margin-bottom:3px}
+.layer span{font-size:12.5px;color:var(--text-3);line-height:1.65}
+
+/* 搜索反馈 */
+.search-feedback{
+  display:none;font-size:13px;color:var(--text-3);
+  background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius-sm);
+  padding:12px 16px;margin-bottom:18px;
+}
+.search-feedback.on{display:block}
+.search-feedback b{color:var(--brand)}
+
+/* 页尾 */
+.site-foot{
+  border-top:1px solid var(--line);background:var(--bg-soft);
+  padding:38px 0 26px;font-size:13px;color:var(--text-3);
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px;margin-bottom:26px}
+.foot-brand .logo{margin-bottom:11px}
+.foot-brand p{font-size:12.5px;line-height:1.75;max-width:320px;color:var(--text-3)}
+.foot-col h4{font-size:13px;color:var(--text);margin-bottom:9px;font-weight:700}
+.foot-col ul{list-style:none;padding:0;margin:0}
+.foot-col li{margin-bottom:6px}
+.foot-col a{font-size:12.5px;color:var(--text-3)}
+.foot-col a:hover{color:var(--brand)}
+.foot-bottom{
+  border-top:1px solid var(--line-soft);padding-top:16px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;
+}
+.foot-bottom .disc{max-width:640px;line-height:1.7}
+
+@media (max-width:1024px){
+  :root{--sticky-h:100px}
+  .layout{grid-template-columns:minmax(0,1fr) 250px}
+  .col-left{display:none}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-inner{grid-template-columns:1fr;gap:28px;padding:38px 0 42px}
+  .hero-visual{height:280px;max-width:420px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:150px}
+  .search-box input:focus{width:170px}
+}
+@media (max-width:740px){
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--bg-soft);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:10px 16px 14px;gap:2px;z-index:70}
+  .main-nav.open{display:flex}
+  .main-nav a{padding:9px 10px}
+  .menu-toggle{display:flex}
+  .head-inner{position:relative;gap:10px;min-height:60px}
+  .search-box{display:none}
+  .layout{grid-template-columns:minmax(0,1fr);padding:22px 0 40px}
+  .col-right{position:static;flex-direction:column}
+  .card-grid{grid-template-columns:1fr}
+  .dyn-list{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .cmt-grid{grid-template-columns:1fr}
+  .layer-grid{grid-template-columns:1fr}
+  .news{grid-template-columns:100px minmax(0,1fr)}
+  .news img{width:100px}
+  .article{padding:20px 18px}
+  .hero h1{font-size:26px}
+  .hero-visual{height:240px}
+  .phone{width:160px;height:240px;right:0}
+  .float-1{width:142px}
+  .float-2{width:158px;bottom:16px}
+  .foot-grid{grid-template-columns:1fr;gap:20px}
+  .wrap{padding:0 16px}
+  .overview .ov-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <div class="nb-text">本周新增 <b>14 条</b> 画质实测记录 · 11 月 25 日更新「高清分区」6 个内容入口</div>
+    <a class="nb-link" href="/#latest">查看更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="/#top" aria-label="抖音国际版黄版免费高清视频首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="4" width="18" height="16" rx="4" stroke="#1a1400" stroke-width="1.8"/>
+          <path d="M10 9.2v5.6l4.6-2.8L10 9.2Z" fill="#1a1400"/>
+          <circle cx="17.6" cy="7.4" r="1.5" fill="#1a1400"/>
+        </svg>
+      </span>
+      <span class="logo-text">抖音国际版<span>黄版</span>免费高清视频</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="/#overview">领域概览</a>
+      <a href="/#picks">精选条目</a>
+      <a href="/#latest">更新动态</a>
+      <a href="/#channels">分类入口</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">观看路径</a>
+      <a href="/#faq">常见问题</a>
+      <a href="/#comments">用户评论</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search-box">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+        <input type="search" id="siteSearch" placeholder="搜索条目 / 类型" aria-label="搜索页面内容">
+      </div>
+      <a class="btn-primary" href="/#picks">开始浏览</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="hero-tag">画质实测 · 版本差异 · 内容分区</span>
+      <h1>抖音国际版黄版免费高清视频</h1>
+      <p class="hero-desc">围绕短视频的<b>清晰度档位、码率表现、分区内容与版本功能差异</b>做具体梳理：哪些类型在 1080P 下细节保留更好，哪些场景适合用 720P 省流量，播放设置里的「高清优先」到底影响什么。适合想弄清观看体验、又不想被模糊说法绕晕的用户。</p>
+      <div class="hero-btns">
+        <a class="btn-primary" href="/#picks">查看 9 个精选条目</a>
+        <a class="btn-ghost" href="/#deep">读画质解析</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>14</strong><span>本周实测记录</span></div>
+        <div><strong>9</strong><span>精选条目</span></div>
+        <div><strong>8</strong><span>内容分区</span></div>
+        <div><strong>6</strong><span>高频问答</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="phone-screen">
+          <span class="bar w3"></span>
+          <span class="bar w1"></span>
+          <span class="bar w2"></span>
+        </div>
+        <div class="phone-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"/></svg></div>
+      </div>
+      <div class="float-card float-1">
+        <b>1080P 高清档</b>
+        码率 4.2Mbps · 细节保留好
+      </div>
+      <div class="float-card float-2">
+        <span class="tagline">画质对比</span>
+        <b>同场景 720P vs 1080P</b>
+        夜景噪点差异最明显
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏主体 -->
+<div class="wrap layout">
+
+  <!-- 左频道索引 -->
+  <aside class="col-left" aria-label="频道索引">
+    <div class="side-title">频道索引</div>
+    <ul class="chan-list">
+      <li><a class="active" href="/#overview">领域概览<span class="cnt">01</span></a></li>
+      <li><a href="/#picks">精选条目<span class="cnt">09</span></a></li>
+      <li><a href="/#latest">更新动态<span class="cnt">10</span></a></li>
+      <li><a href="/#channels">分类入口<span class="cnt">08</span></a></li>
+      <li><a href="/#deep">深度解析<span class="cnt">06</span></a></li>
+      <li><a href="/#guide">观看路径<span class="cnt">05</span></a></li>
+      <li><a href="/#faq">常见问题<span class="cnt">06</span></a></li>
+      <li><a href="/#comments">用户评论<span class="cnt">16</span></a></li>
+      <li><a href="/#news">相关资讯<span class="cnt">06</span></a></li>
+      <li><a href="/#related">相关推荐<span class="cnt">08</span></a></li>
+      <li><a href="/#timeline">版本时间线<span class="cnt">05</span></a></li>
+    </ul>
+  </aside>
+
+  <!-- 主内容 -->
+  <main>
+
+    <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+
+    <!-- 1. 领域概览 -->
+    <section class="section" id="overview">
+      <div class="sec-head">
+        <div>
+          <h2>短视频高清观看领域概览</h2>
+          <div class="sub">清楚度档位、内容分区、版本功能三条主线</div>
+        </div>
+      </div>
+      <div class="overview">
+        <p>短视频的观看体验由几件事共同决定：<strong>上传端的源画质、平台转码后的档位、你设备当前的网络协商结果，以及播放器默认开启的清晰度策略</strong>。围绕抖音国际版黄版免费高清视频这类讨论，用户真正关心的往往不是名字，而是「我看到的画面到底清不清楚」「同一个视频为什么别人更清晰」「哪个分区的内容更耐看」。</p>
+        <p>内容方向上，短视频大体分成生活记录、旅拍风景、美食制作、舞蹈健身、知识口播、影视剪辑、游戏实况与音乐现场八大类。不同类别对清晰度的敏感度差别很大：<strong>旅拍风景和影视剪辑</strong>吃细节，山脊线条、字幕边缘一旦压缩就糊；<strong>知识口播和音乐现场</strong>更吃声音与稳定帧率；<strong>美食制作</strong>则需要色彩还原准确，否则食材质感失真。</p>
+        <p>版本层面的讨论集中在功能入口位置、默认清晰度策略、分区推荐权重与设置项命名差异。这些差异会直接影响「打开就能看到高清」还是「每次都要手动切档」。当前值得关注的具体内容包括 11 月新上线的夜景分区、竖屏 4K 试点的码率表现，以及播放器「智能清晰度」在弱网下的降档逻辑。</p>
+        <div class="ov-grid">
+          <div class="ov-item"><b>清晰度档位</b><span>流畅 360P / 标清 480P / 高清 720P / 超清 1080P，部分内容试点 4K</span></div>
+          <div class="ov-item"><b>关键影响因素</b><span>源片码率、转码策略、网络协商、播放器默认档位</span></div>
+          <div class="ov-item"><b>内容敏感度</b><span>风景与剪辑最吃细节，口播与音乐更吃音画同步</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 精选内容推荐 -->
+    <section class="section" id="picks">
+      <div class="sec-head">
+        <div>
+          <h2>精选内容条目</h2>
+          <div class="sub">9 个可具体查看的方向，均标注画质表现与适合人群</div>
+        </div>
+        <a class="sec-more" href="/#channels">按分区筛选</a>
+      </div>
+      <div class="card-grid" id="pickGrid">
+
+        <article class="card" data-keywords="夜景分区 城市灯光 1080P">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yejing-fenqu21/400/300" width="400" height="300" loading="lazy" alt="城市夜景灯光短视频画面">
+            <span class="card-badge">夜景分区</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜景灯光实录合集</h3>
+            <p class="look">11 月新开的夜景分区主打低照度画面，天桥车流、江面倒影、楼体轮廓三类镜头最考验转码。1080P 档下霓虹边缘仍能保住，720P 会出现明显色块扩散。</p>
+            <div class="tagrow"><span class="tag hl">1080P 实测</span><span class="tag">低照度</span><span class="tag">城市旅拍</span></div>
+            <div class="card-meta"><span>更新 2026-11-24</span><span class="hot">热度 9.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="旅拍风景 山脊 4K 码率">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/lvpai-fengjing08/400/300" width="400" height="300" loading="lazy" alt="高山云海旅拍短视频画面">
+            <span class="card-badge">旅拍风景</span>
+          </div>
+          <div class="card-body">
+            <h3>高山云海延时与徒步跟拍</h3>
+            <p class="look">延时段落用 4K 试点上传，云层过渡的渐变层次保留完整；徒步跟拍段落在 1080P 下防抖裁切后边缘略有软化，但整体锐度仍优于标清档。</p>
+            <div class="tagrow"><span class="tag hl">4K 试点</span><span class="tag">延时摄影</span><span class="tag">户外徒步</span></div>
+            <div class="card-meta"><span>更新 2026-11-22</span><span class="hot">热度 9.1</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="美食制作 色彩还原 竖屏">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/meishi-zhizuo34/400/300" width="400" height="300" loading="lazy" alt="铁锅爆炒食材特写画面">
+            <span class="card-badge">美食制作</span>
+          </div>
+          <div class="card-body">
+            <h3>铁锅爆炒火候特写系列</h3>
+            <p class="look">油温起烟、食材下锅、酱汁收浓三个关键节点都用微距拍摄。高清档能看出油花质感，标清档会把焦边糊成一片，色彩还原差距最直观。</p>
+            <div class="tagrow"><span class="tag hl">色彩还原</span><span class="tag">微距</span><span class="tag">家常菜</span></div>
+            <div class="card-meta"><span>更新 2026-11-21</span><span class="hot">热度 8.8</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="知识口播 字幕清晰 竖屏">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/zhishi-koubo17/400/300" width="400" height="300" loading="lazy" alt="竖屏知识口播画面与字幕">
+            <span class="card-badge">知识口播</span>
+          </div>
+          <div class="card-body">
+            <h3>三分钟讲清一个概念的竖屏口播</h3>
+            <p class="look">画面元素简单，但对字幕锐利度要求高。实测在 480P 档下小号字幕会出现明显锯齿，720P 以上才稳定可读，是判断清晰度是否够用的快捷参照。</p>
+            <div class="tagrow"><span class="tag hl">字幕锐度</span><span class="tag">知识科普</span><span class="tag">竖屏</span></div>
+            <div class="card-meta"><span>更新 2026-11-20</span><span class="hot">热度 8.5</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="舞蹈健身 帧率 动作连贯">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/wudao-jianshen42/400/300" width="400" height="300" loading="lazy" alt="舞蹈动作跟拍画面">
+            <span class="card-badge">舞蹈健身</span>
+          </div>
+          <div class="card-body">
+            <h3>城市街舞分解动作跟拍</h3>
+            <p class="look">快速旋转与手势切换段落最吃帧率，60 帧上传的片段在低档位会被压成 30 帧，动作拖影明显。建议在设置中确认「高帧率播放」是否开启。</p>
+            <div class="tagrow"><span class="tag hl">60 帧</span><span class="tag">街舞</span><span class="tag">动作分解</span></div>
+            <div class="card-meta"><span>更新 2026-11-19</span><span class="hot">热度 8.3</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="影视剪辑 字幕边缘 压缩">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yingshi-jianji56/400/300" width="400" height="300" loading="lazy" alt="影视剪辑片段与字幕条画面">
+            <span class="card-badge">影视剪辑</span>
+          </div>
+          <div class="card-body">
+            <h3>经典片段二次剪辑与字幕重排</h3>
+            <p class="look">剪辑类内容对压缩最敏感，快速转场处的字幕描边容易糊成光晕。1080P 档位下转场帧仍能分辨，标清档则会丢失整行小字。</p>
+            <div class="tagrow"><span class="tag hl">转场帧</span><span class="tag">二次剪辑</span><span class="tag">字幕重排</span></div>
+            <div class="card-meta"><span>更新 2026-11-18</span><span class="hot">热度 8.7</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="游戏实况 高动态 码率">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/youxi-shikuang29/400/300" width="400" height="300" loading="lazy" alt="游戏实况高动态画面">
+            <span class="card-badge">游戏实况</span>
+          </div>
+          <div class="card-body">
+            <h3>竞速类游戏高动态场景录制</h3>
+            <p class="look">高速移动与粒子特效会把码率顶到上限，弱网下自动降档后画面出现大面积马赛克。手动锁定高清档、关闭智能清晰度可缓解。</p>
+            <div class="tagrow"><span class="tag hl">高码率</span><span class="tag">竞速</span><span class="tag">粒子特效</span></div>
+            <div class="card-meta"><span>更新 2026-11-17</span><span class="hot">热度 8.2</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="音乐现场 音画同步 现场收音">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yinyue-xianchang11/400/300" width="400" height="300" loading="lazy" alt="小型音乐现场演出画面">
+            <span class="card-badge">音乐现场</span>
+          </div>
+          <div class="card-body">
+            <h3>小型 Livehouse 现场收音实录</h3>
+            <p class="look">多机位切换加现场收音，难点在音画同步。部分设备在低档位下会出现 80 毫秒左右的延迟，鼓点与画面错位，切到高清档后基本对齐。</p>
+            <div class="tagrow"><span class="tag hl">音画同步</span><span class="tag">现场收音</span><span class="tag">多机位</span></div>
+            <div class="card-meta"><span>更新 2026-11-16</span><span class="hot">热度 8.0</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="生活记录 竖屏 手持">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/shenghuo-jilu63/400/300" width="400" height="300" loading="lazy" alt="日常街头手持竖屏记录画面">
+            <span class="card-badge">生活记录</span>
+          </div>
+          <div class="card-body">
+            <h3>旧城区一天的街头手持记录</h3>
+            <p class="look">手持画面本身带轻微抖动，压缩后会放大噪点。这类内容对清晰度要求没那么苛刻，720P 已能看清招牌文字，适合流量有限的场景。</p>
+            <div class="tagrow"><span class="tag hl">手持</span><span class="tag">城市记录</span><span class="tag">竖屏</span></div>
+            <div class="card-meta"><span>更新 2026-11-15</span><span class="hot">热度 7.9</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. 最新更新 / 动态 -->
+    <section class="section" id="latest">
+      <div class="sec-head">
+        <div>
+          <h2>最新更新与动态</h2>
+          <div class="sub">10 条具体变动，时间截至 2026 年 11 月 25 日</div>
+        </div>
+      </div>
+      <div class="dyn-list">
+        <div class="dyn-item"><span class="time">今天 09:40</span><div class="txt"><b>夜景分区新增 6 个内容入口</b><span>按「车流」「江景」「楼体」细分，入口页直接显示最高可用档位。</span></div></div>
+        <div class="dyn-item"><span class="time">今天 08:15</span><div class="txt"><b>播放器「智能清晰度」降档阈值调整</b><span>弱网判定从 1.2Mbps 下调到 0.9Mbps，弱网下更少自动切到标清。</span></div></div>
+        <div class="dyn-item"><span class="time">昨天 21:10</span><div class="txt"><b>竖屏 4K 试点扩至旅拍分区</b><span>试点条目在详情页标注「4K 源」，实测码率约 12Mbps。</span></div></div>
+        <div class="dyn-item"><span class="time">昨天 17:32</span><div class="txt"><b>《城市夜景灯光实录合集》更新第 12 段</b><span>新增立交桥长曝光段，1080P 下车灯拖影连续无断裂。</span></div></div>
+        <div class="dyn-item"><span class="time">11 月 23 日</span><div class="txt"><b>剪辑类内容字幕规范更新</b><span>建议最小字号提高 2 号，避免标清档下小字丢失。</span></div></div>
+        <div class="dyn-item"><span class="time">11 月 22 日</span><div class="txt"><b>《高山云海延时与徒步跟拍》上线第 3 集</b><span>本集含 4K 试点片段，与 1080P 版本做同屏对比。</span></div></div>
+        <div class="dyn-item"><span class="time">11 月 21 日</span><div class="txt"><b>美食分区新增「色彩校准」标签</b><span>标注过的条目在上传端做过白平衡统一，跨设备色差更小。</span></div></div>
+        <div class="dyn-item"><span class="time">11 月 20 日</span><div class="txt"><b>知识口播字幕锐度实测数据发布</b><span>480P / 720P / 1080P 三档下小号字幕可读性对照。</span></div></div>
+        <div class="dyn-item"><span class="time">11 月 18 日</span><div class="txt"><b>游戏实况「手动锁档」入口前移</b><span>播放页长按可快速锁定当前清晰度，不再进入二级设置。</span></div></div>
+        <div class="dyn-item"><span class="time">11 月 16 日</span><div class="txt"><b>音乐现场音画同步补偿测试</b><span>针对 80 毫秒延迟问题上线补偿开关，默认关闭。</span></div></div>
+      </div>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="section" id="channels">
+      <div class="sec-head">
+        <div>
+          <h2>内容分类入口</h2>
+          <div class="sub">8 个垂类，按内容敏感度排序</div>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <a class="cat" href="/#picks"><b>旅拍风景</b><span>最吃细节 · 4K 试点</span></a>
+        <a class="cat" href="/#picks"><b>影视剪辑</b><span>字幕边缘易糊</span></a>
+        <a class="cat" href="/#picks"><b>夜景灯光</b><span>低照度噪点对比</span></a>
+        <a class="cat" href="/#picks"><b>美食制作</b><span>色彩还原优先</span></a>
+        <a class="cat" href="/#picks"><b>舞蹈健身</b><span>帧率与拖影</span></a>
+        <a class="cat" href="/#picks"><b>游戏实况</b><span>高动态码率</span></a>
+        <a class="cat" href="/#picks"><b>知识口播</b><span>字幕锐度参照</span></a>
+        <a class="cat" href="/#picks"><b>音乐现场</b><span>音画同步</span></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="section" id="deep">
+      <div class="sec-head">
+        <div>
+          <h2>深度解析：清晰度到底差在哪</h2>
+          <div class="sub">档位、码率、转码与播放器策略四层拆解</div>
+        </div>
+      </div>
+      <div class="article">
+        <h3>一、四个档位的实际差别不只在分辨率</h3>
+        <p>很多人把清晰度简单等同于分辨率数字，实际上<strong>流畅 360P、标清 480P、高清 720P、超清 1080P</strong> 四档之间的差距，更多体现在码率和编码策略上。同一段旅拍素材，1080P 档可能给到 4Mbps 左右，720P 档只有 1.8Mbps，剩下的差距全靠编码器在细节上做取舍。</p>
+        <p>取舍的规律大致是这样：编码器优先保住整体亮度与运动连贯性，牺牲的是高频细节——也就是树叶纹理、字幕描边、织物纹路这类细密结构。所以判断一个档位够不够用，与其看数字，不如找画面里有没有「细密结构」。</p>
+        <div class="callout"><b>快速判断：</b>如果画面里出现小号字幕、栏杆、铁丝网、密集树叶，720P 以下的差距会立刻暴露；如果是大面积天空、纯色背景、人物中景，480P 和 1080P 的肉眼差别其实有限。</div>
+
+        <h3>二、转码链路决定了你看到的「高清」上限</h3>
+        <p>从上传到播放，视频通常要经过至少两道转码：上传端的源片处理，和分发端的多档位生成。源片质量差的内容，即便标着 1080P，实际有效细节也可能只相当于 720P。这就是为什么有些条目看起来「标了高清却不清楚」。</p>
+        <ul>
+          <li><strong>源片码率不足：</strong>手机默认录制档位偏低，后期再拉高分辨率没有意义。</li>
+          <li><strong>二次剪辑压缩：</strong>剪辑类内容来回导出两三次，细节层层衰减。</li>
+          <li><strong>动态裁切：</strong>防抖裁切会损失约 10%—15% 的画面边缘，等效分辨率下降。</li>
+          <li><strong>分发档位缺失：</strong>部分内容只生成了 720P 档，播放器再怎样设置也切不到更高。</li>
+        </ul>
+
+        <h3>三、不同内容类型的敏感度对照</h3>
+        <p>把八类内容按「对清晰度的敏感程度」排一排，能省下不少无谓的画质焦虑。下表是 11 月实测中比较稳定的结论：</p>
+        <table class="compare">
+          <thead>
+            <tr><th>内容类型</th><th>最敏感的要素</th><th>建议最低档位</th><th>典型问题</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>旅拍风景</b></td><td>细节纹理、渐变层次</td><td>1080P</td><td>云层出现色带</td></tr>
+            <tr><td><b>影视剪辑</b></td><td>字幕边缘、转场帧</td><td>1080P</td><td>小字糊成光晕</td></tr>
+            <tr><td><b>夜景灯光</b></td><td>暗部噪点、色彩扩散</td><td>1080P</td><td>霓虹边缘色块</td></tr>
+            <tr><td><b>美食制作</b></td><td>色彩还原、质感</td><td>720P</td><td>食材颜色偏灰</td></tr>
+            <tr><td><b>舞蹈健身</b></td><td>帧率、动作拖影</td><td>720P + 高帧率</td><td>旋转段拖影</td></tr>
+            <tr><td><b>游戏实况</b></td><td>码率上限、动态补偿</td><td>1080P</td><td>粒子特效马赛克</td></tr>
+            <tr><td><b>知识口播</b></td><td>字幕锐度</td><td>720P</td><td>小号字幕锯齿</td></tr>
+            <tr><td><b>音乐现场</b></td><td>音画同步</td><td>720P</td><td>鼓点错位</td></tr>
+          </tbody>
+        </table>
+
+        <h3>四、播放器策略比档位设置更影响观感</h3>
+        <p>大部分播放器默认开启「智能清晰度」，会根据实时带宽在档位之间来回切换。问题在于切换不是无感的：一次降档再升档，画面会经历重新缓冲和短暂模糊，观感比一直用低一档更差。弱网环境下，<strong>手动锁定一个稳定档位</strong>往往比让它自己抖动更舒服。</p>
+        <p>另外两个常被忽略的设置项：一是「高帧率播放」，关闭后 60 帧源会被压成 30 帧，舞蹈和游戏类内容影响明显；二是「仅 Wi-Fi 下高清」，开启后移动网络下会强制降到标清，实测不少用户误开后以为内容本身不清楚。</p>
+
+        <h3>五、免费观看与清晰度之间没有必然冲突</h3>
+        <p>「免费」和「高清」在技术上并不对立，真正的限制通常来自带宽成本和内容方的分发策略。对普通用户而言，可行的做法是：优先在 Wi-Fi 环境下以 1080P 观看细节敏感类内容，移动网络下按类型降到 720P，遇到明显糊的画面先检查播放器档位和智能清晰度开关，再判断是不是内容源本身的问题。</p>
+        <p>至于版本之间的功能差异，建议把注意力放在三个具体位置：播放页长按是否有快速锁档、设置里清晰度默认值能否固定、分区入口是否标注最高可用档位。这三点比界面配色或命名差异更能影响日常使用。</p>
+      </div>
+    </section>
+
+    <!-- 6. 观看路径指南 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <div>
+          <h2>观看路径与判断顺序</h2>
+          <div class="sub">从入门到选片的 5 步，按内容消费顺序排列</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="s-body"><b>先定类型，再谈档位</b><span>先想清楚今天要看的是风景、剪辑还是口播。类型决定敏感度，敏感度决定你需要哪一档，顺序别反。</span></div></div>
+        <div class="step"><div class="s-body"><b>用知识口播做清晰度基准</b><span>找一条带小号字幕的口播内容，在 480P 和 720P 之间切一次。字幕能看清，说明当前档位对多数内容够用。</span></div></div>
+        <div class="step"><div class="s-body"><b>细节敏感类直接上 1080P</b><span>旅拍、剪辑、夜景三类不必犹豫，1080P 与 720P 的差距在这些内容上最直观，省下的流量换不回细节。</span></div></div>
+        <div class="step"><div class="s-body"><b>判断一个条目值不值得投入时间</b><span>看前 8 秒是否有明确信息点、画面是否稳定、字幕是否完整。三者缺一，通常后面也不会有惊喜。</span></div></div>
+        <div class="step"><div class="s-body"><b>同类条目横向比较看三点</b><span>同题材下比较源片码率标注、更新频率和镜头语言。更新稳定、镜头有设计的条目，长期观看体验更可靠。</span></div></div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="sec-head">
+        <div>
+          <h2>常见问题</h2>
+          <div class="sub">6 个高频疑问，围绕清晰度与类型选择</div>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>短视频的 1080P 和 720P 差别真的明显吗？</summary>
+          <div class="ans">取决于内容类型。旅拍、影视剪辑、夜景三类差别非常明显，尤其是字幕边缘和暗部噪点；纯色背景的口播或人物中景，两者差别有限。判断方法很简单：找画面里有没有细密结构，有就选 1080P。</div>
+        </details>
+        <details>
+          <summary>为什么同一个视频，别人看比我清楚？</summary>
+          <div class="ans">常见原因有三个：对方在 Wi-Fi 下手动锁定了高清档，你的播放器开了智能清晰度并在弱网下降档，或者对方设备屏幕尺寸更小、像素密度更高，同样的码率看起来更锐利。先检查播放器档位，再比较网络环境。</div>
+        </details>
+        <details>
+          <summary>第一次接触，从哪类内容开始看比较好？</summary>
+          <div class="ans">建议从知识口播或美食制作入手。这两类画面元素相对简单，对设备和解码压力小，容易建立稳定的观看节奏；等熟悉了播放器设置，再进入旅拍风景和影视剪辑这类细节敏感内容。</div>
+        </details>
+        <details>
+          <summary>夜景类内容为什么总是显得噪点多？</summary>
+          <div class="ans">低照度环境下，拍摄端需要提高感光度，噪点本身就在源片里；转码时码率不足会进一步放大噪点。1080P 档能保住一部分暗部层次，720P 以下噪点会连成块状。这不是播放器的问题，源头就在拍摄条件。</div>
+        </details>
+        <details>
+          <summary>舞蹈和游戏类内容该怎么设置才不拖影？</summary>
+          <div class="ans">关键是帧率而不是分辨率。先确认播放器的「高帧率播放」已开启，再把清晰度固定在高清档以上。如果仍然拖影，多半是源片以 30 帧上传，这时换条目比调设置更有效。</div>
+        </details>
+        <details>
+          <summary>免费观看会不会被限制清晰度？</summary>
+          <div class="ans">技术上免费与高清并不冲突，限制通常来自带宽成本和分发策略。实际体验中更常见的情况是：移动网络下被自动降档，或者该条目本身只生成了 720P 档。先排除这两个原因，再判断是不是策略限制。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8. 用户评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <div>
+          <h2>用户评论</h2>
+          <div class="sub">16 条来自实际观看的反馈，含中性评价</div>
+        </div>
+      </div>
+      <div class="cmt-grid">
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffd23f">林</span><span class="name">林间有雾</span><span class="when">今天 10:12</span></div><p>夜景分区那组车流镜头，切到 <b>1080P</b> 之后霓虹边缘终于不糊了，之前一直以为是我手机屏幕的问题。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3fd0ff">陈</span><span class="name">陈小满</span><span class="when">今天 09:03</span></div><p>知识口播那个字幕测试很有用，480P 下小字确实锯齿严重，现在固定用 720P 看口播类。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ff3d71">周</span><span class="name">周不困</span><span class="when">昨天 22:41</span></div><p>剪辑类内容是真的吃亏，来回导出两次细节就没了。同一段素材不同博主发出来清晰度差一截。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3ddc97">许</span><span class="name">许一舟</span><span class="when">昨天 20:18</span></div><p>智能清晰度关掉之后观感稳定很多，之前弱网来回切档看得头疼。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#b07845">赵</span><span class="name">赵铁柱</span><span class="when">11 月 24 日</span></div><p>旅拍那集 4K 试点确实能看出差别，云层过渡没有色带。不过流量也是真的费。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a93a8">吴</span><span class="name">吴慢慢</span><span class="when">11 月 24 日</span></div><p>美食类的色彩还原比清晰度更重要，有些标着 1080P 但颜色偏灰，看着没食欲。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffd23f">郑</span><span class="name">郑在听歌</span><span class="when">11 月 23 日</span></div><p>音乐现场那个音画延迟我遇到过，鼓点总是慢半拍，开了补偿开关好一些但没完全解决。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3fd0ff">孙</span><span class="name">孙小北</span><span class="when">11 月 23 日</span></div><p>街舞那段 60 帧的对比太直观了，30 帧下旋转根本看不清手的位置。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ff3d71">何</span><span class="name">何止于此</span><span class="when">11 月 22 日</span></div><p>游戏实况高动态那段，弱网降档后马赛克一片。手动锁档确实有用，就是每次要长按有点麻烦。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3ddc97">马</span><span class="name">马小跳</span><span class="when">11 月 22 日</span></div><p>生活记录类我觉得 720P 完全够了，又不是看风景，能看清招牌就行。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#b07845">冯</span><span class="name">冯一鸣</span><span class="when">11 月 21 日</span></div><p>建议把「仅 Wi-Fi 下高清」默认关掉，我朋友开了之后一直以为内容本身不清楚。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a93a8">曹</span><span class="name">曹半仙</span><span class="when">11 月 21 日</span></div><p>总体来说清晰度这块讲得比较实在，没有一味吹高清，也说了哪些类型不用太在意。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ffd23f">沈</span><span class="name">沈知白</span><span class="when">11 月 20 日</span></div><p>希望多一些源片码率的标注，现在只能靠眼睛猜，不太方便。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3fd0ff">韩</span><span class="name">韩梅梅</span><span class="when">11 月 20 日</span></div><p>美食微距那段油花质感，标清档真的看不出来，高清档一眼就能分辨。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#ff3d71">邓</span><span class="name">邓小超</span><span class="when">11 月 19 日</span></div><p>比较想知道竖屏 4K 什么时候能全量，现在只有旅拍分区有试点。</p></div>
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3ddc97">杨</span><span class="name">杨树下</span><span class="when">11 月 18 日</span></div><p>过度追求 1080P 也没必要，有些内容源本身就不行，强开高清只是浪费流量。</p></div>
+      </div>
+    </section>
+
+    <!-- 9. 相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <div>
+          <h2>相关资讯</h2>
+          <div class="sub">6 条 11 月内的具体动态</div>
+        </div>
+      </div>
+      <div class="news-list">
+        <a class="news" href="/#deep">
+          <img src="https://picsum.photos/seed/zixun-yejing01/600/400" width="600" height="400" loading="lazy" alt="夜景分区上线相关内容配图">
+          <div class="n-body">
+            <h3>夜景分区上线首周：低照度画面成清晰度分水岭</h3>
+            <div class="n-meta">2026-11-25 · 分区动态</div>
+            <div class="n-sum">首周收录 6 个内容入口，实测显示 1080P 与 720P 在霓虹边缘的差距最大，是近期最直观的画质对照素材。</div>
+          </div>
+        </a>
+        <a class="news" href="/#deep">
+          <img src="https://picsum.photos/seed/zixun-4k02/600/400" width="600" height="400" loading="lazy" alt="竖屏4K试点相关内容配图">
+          <div class="n-body">
+            <h3>竖屏 4K 试点扩至旅拍，码率约 12Mbps</h3>
+            <div class="n-meta">2026-11-24 · 画质技术</div>
+            <div class="n-sum">试点条目在详情页标注「4K 源」，移动网络下会自动回落到 1080P，实际观看仍以高清档为主。</div>
+          </div>
+        </a>
+        <a class="news" href="/#guide">
+          <img src="https://picsum.photos/seed/zixun-zimu03/600/400" width="600" height="400" loading="lazy" alt="剪辑字幕规范相关内容配图">
+          <div class="n-body">
+            <h3>剪辑类内容字幕规范更新，最小字号上调</h3>
+            <div class="n-meta">2026-11-23 · 制作规范</div>
+            <div class="n-sum">调整主要针对标清档下小字丢失的问题，建议最小字号提高 2 号，并避免使用过细描边。</div>
+          </div>
+        </a>
+        <a class="news" href="/#latest">
+          <img src="https://picsum.photos/seed/zixun-suodang04/600/400" width="600" height="400" loading="lazy" alt="播放器锁档入口相关内容配图">
+          <div class="n-body">
+            <h3>播放页长按锁档入口前移，减少进设置步骤</h3>
+            <div class="n-meta">2026-11-18 · 功能调整</div>
+            <div class="n-sum">游戏实况用户反馈最积极，高动态场景下不再需要中途跳出去改清晰度。</div>
+          </div>
+        </a>
+        <a class="news" href="/#faq">
+          <img src="https://picsum.photos/seed/zixun-yinhua05/600/400" width="600" height="400" loading="lazy" alt="音乐现场音画同步相关内容配图">
+          <div class="n-body">
+            <h3>音乐现场音画同步补偿开关上线，默认关闭</h3>
+            <div class="n-meta">2026-11-16 · 播放体验</div>
+            <div class="n-sum">针对低档位下约 80 毫秒的延迟问题，开启后能明显改善鼓点错位，但对口型类内容效果一般。</div>
+          </div>
+        </a>
+        <a class="news" href="/#channels">
+          <img src="https://picsum.photos/seed/zixun-fenlei06/600/400" width="600" height="400" loading="lazy" alt="内容分区敏感度相关内容配图">
+          <div class="n-body">
+            <h3>八类内容清晰度敏感度对照数据发布</h3>
+            <div class="n-meta">2026-11-14 · 实测汇总</div>
+            <div class="n-sum">旅拍、剪辑、夜景三类列第一梯队，口播与音乐现场更依赖帧率与音画同步，结论可直接用于档位选择。</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 10. 相关推荐 -->
+    <section class="section" id="related">
+      <div class="sec-head">
+        <div>
+          <h2>相关推荐方向</h2>
+          <div class="sub">延伸方向与对照主题，非当下热门条目</div>
+        </div>
+      </div>
+      <div class="rec-tags">
+        <a href="/#deep">码率与分辨率的关系 <small>概念</small></a>
+        <a href="/#deep">转码链路详解 <small>技术</small></a>
+        <a href="/#guide">细节敏感度判断法 <small>方法</small></a>
+        <a href="/#faq">智能清晰度开关 <small>设置</small></a>
+        <a href="/#faq">高帧率播放影响 <small>设置</small></a>
+        <a href="/#channels">夜景低照度拍摄 <small>类型</small></a>
+        <a href="/#picks">竖屏 4K 试点条目 <small>条目</small></a>
+        <a href="/#latest">版本功能差异对照 <small>对比</small></a>
+      </div>
+    </section>
+
+    <!-- 11. 版本时间线 -->
+    <section class="section" id="timeline">
+      <div class="sec-head">
+        <div>
+          <h2>功能与画质时间线</h2>
+          <div class="sub">近 30 天内的关键节点</div>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-date">2026-11-25</div><b>夜景分区上线 6 个内容入口</b><span>按车流、江景、楼体细分，入口页标注最高可用档位。</span></div>
+        <div class="tl-item"><div class="tl-date">2026-11-24</div><b>竖屏 4K 试点扩展至旅拍</b><span>试点条目码率约 12Mbps，移动网络自动回落 1080P。</span></div>
+        <div class="tl-item"><div class="tl-date">2026-11-18</div><b>播放页长按锁档入口前移</b><span>减少进入二级设置的步骤，高动态内容受益最明显。</span></div>
+        <div class="tl-item"><div class="tl-date">2026-11-16</div><b>音画同步补偿开关上线</b><span>默认关闭，针对低档位下约 80 毫秒延迟。</span></div>
+        <div class="tl-item"><div class="tl-date">2026-11-03</div><b>智能清晰度降档阈值下调</b><span>弱网判定从 1.2Mbps 调整到 0.9Mbps。</span></div>
+      </div>
+    </section>
+
+    <!-- 12. 可信度分层 -->
+    <section class="section" id="layers">
+      <div class="sec-head">
+        <div>
+          <h2>条目可信度分层</h2>
+          <div class="sub">按画质标注与实测一致性划分</div>
+        </div>
+      </div>
+      <div class="layer-grid">
+        <div class="layer l1">
+          <span class="lv">高一致</span>
+          <b>标注与实测吻合</b>
+          <span>详情页标注最高档位，实测可稳定达到，源片码率充足，代表：高山云海延时、城市夜景灯光实录。</span>
+        </div>
+        <div class="layer l2">
+          <span class="lv">部分偏差</span>
+          <b>标注与实际略有差距</b>
+          <span>标注 1080P 但部分片段实际有效细节接近 720P，多因二次剪辑导出，代表：部分影视剪辑类条目。</span>
+        </div>
+        <div class="layer l3">
+          <span class="lv">需谨慎参考</span>
+          <b>仅单一档位生成</b>
+          <span>未生成高清档，播放器无法切换，常见于早期上传的生活记录，建议按当前可用档位判断。</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="col-right" aria-label="辅助信息">
+    <div class="side-panel">
+      <div class="side-title">本周热度榜</div>
+      <ol class="rank-list">
+        <li><a href="/#picks">城市夜景灯光实录合集<span class="meta">1080P · 热度 9.4</span></a></li>
+        <li><a href="/#picks">高山云海延时与徒步跟拍<span class="meta">4K 试点 · 9.1</span></a></li>
+        <li><a href="/#picks">铁锅爆炒火候特写系列<span class="meta">色彩还原 · 8.8</span></a></li>
+        <li><a href="/#picks">经典片段二次剪辑与字幕重排<span class="meta">转场帧 · 8.7</span></a></li>
+        <li><a href="/#picks">三分钟讲清一个概念的竖屏口播<span class="meta">字幕锐度 · 8.5</span></a></li>
+      </ol>
+    </div>
+    <div class="side-panel">
+      <div class="side-title">实时更新流</div>
+      <ul class="update-feed">
+        <li><span class="t">09:40</span><span class="n"><b>夜景分区</b> 新增 6 入口</span></li>
+        <li><span class="t">08:15</span><span class="n"><b>智能清晰度</b> 阈值调整</span></li>
+        <li><span class="t">昨 21:10</span><span class="n"><b>旅拍分区</b> 4K 试点</span></li>
+        <li><span class="t">昨 17:32</span><span class="n"><b>夜景合集</b> 更新第 12 段</span></li>
+        <li><span class="t">11-23</span><span class="n"><b>剪辑字幕</b> 规范更新</span></li>
+        <li><span class="t">11-18</span><span class="n"><b>播放页</b> 长按锁档</span></li>
+      </ul>
+    </div>
+    <div class="side-panel">
+      <div class="side-title">快速判断</div>
+      <p style="font-size:12.5px;color:var(--text-3);line-height:1.7;margin:0">画面里有没有细密结构？有 → 1080P；没有 → 720P 够用。字幕能看清，说明档位合适。</p>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="/#top">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="4" width="18" height="16" rx="4" stroke="#1a1400" stroke-width="1.8"/>
+              <path d="M10 9.2v5.6l4.6-2.8L10 9.2Z" fill="#1a1400"/>
+              <circle cx="17.6" cy="7.4" r="1.5" fill="#1a1400"/>
+            </svg>
+          </span>
+          <span class="logo-text">抖音国际版<span>黄版</span>免费高清视频</span>
+        </a>
+        <p>聚焦短视频清晰度档位、转码表现、分区内容与版本功能差异的观看参考，用实测对照代替模糊说法。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="/#overview">领域概览</a></li>
+          <li><a href="/#picks">精选条目</a></li>
+          <li><a href="/#latest">更新动态</a></li>
+          <li><a href="/#channels">分类入口</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>深入阅读</h4>
+        <ul>
+          <li><a href="/#deep">画质深度解析</a></li>
+          <li><a href="/#guide">观看路径指南</a></li>
+          <li><a href="/#faq">常见问题</a></li>
+          <li><a href="/#layers">可信度分层</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区与动态</h4>
+        <ul>
+          <li><a href="/#comments">用户评论</a></li>
+          <li><a href="/#news">相关资讯</a></li>
+          <li><a href="/#related">相关推荐</a></li>
+          <li><a href="/#timeline">版本时间线</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="disc">页面中的条目名称、热度、评分与实测数据为示例性内容，用于呈现观看判断方法；具体清晰度表现以实际播放环境为准。</div>
+      <div>© 2026 抖音国际版黄版免费高清视频 · 内容整理</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  if(toggle&&nav){
+    toggle.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+    });
+  }
+
+  var input=document.getElementById('siteSearch');
+  var fb=document.getElementById('searchFeedback');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+
+  function runSearch(){
+    var q=(input.value||'').trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){c.style.display='';});
+      fb.classList.remove('on');fb.textContent='';
+      return;
+    }
+    var hit=0;
+    cards.forEach(function(c){
+      var kw=(c.getAttribute('data-keywords')||'')+' '+c.textContent.toLowerCase();
+      var ok=kw.toLowerCase().indexOf(q)>-1;
+      c.style.display=ok?'':'none';
+      if(ok)hit++;
+    });
+    fb.classList.add('on');
+    fb.innerHTML=hit?('命中 <b>'+hit+'</b> 个精选条目，关键词：'+input.value.replace(/[<>&]/g,'')):('没有找到与「'+input.value.replace(/[<>&]/g,'')+'」匹配的条目，可试试「夜景」「字幕」「4K」等词。');
+  }
+  if(input){input.addEventListener('input',runSearch);}
+})();
+</script>
+</body>
+  </html>
